@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freewayshigate.github.io/titan-quest-2-loot-filter-save-tool/sitemap.xml
